@@ -28,7 +28,11 @@ export class DiscordUsersService {
     let avatarUrl: string | null = null;
 
     if (bot.avatar) {
+<<<<<<< HEAD
       avatarUrl = `https://cdn.discordapp.com/avatars/${bot.id}/${bot.avatar}.png`;
+=======
+      avatarUrl = `${this.deps.config.BACKEND_API_DISCORD_CDN_BASE_URL}/avatars/${bot.id}/${bot.avatar}.png`;
+>>>>>>> 7464971da (added a lot of Babble support)
     }
 
     return {
@@ -49,7 +53,11 @@ export class DiscordUsersService {
 
     if (user.avatar) {
       const extension = user.avatar.startsWith("a_") ? ".gif" : ".png";
+<<<<<<< HEAD
       avatarUrl = `https://cdn.discordapp.com/avatars/${user.id}/${user.avatar}${extension}`;
+=======
+      avatarUrl = `${this.deps.config.BACKEND_API_DISCORD_CDN_BASE_URL}/avatars/${user.id}/${user.avatar}${extension}`;
+>>>>>>> 7464971da (added a lot of Babble support)
     }
 
     return {
@@ -88,7 +96,11 @@ export class DiscordUsersService {
       return {
         ...guild,
         iconUrl:
+<<<<<<< HEAD
           `https://cdn.discordapp.com/icons` +
+=======
+          `${this.deps.config.BACKEND_API_DISCORD_CDN_BASE_URL}/icons` +
+>>>>>>> 7464971da (added a lot of Babble support)
           `/${guild.id}/${guild.icon}.${iconFormat}?size=${iconSize}`,
         benefits: {
           maxFeeds: benefits.maxFeeds,
@@ -132,7 +144,11 @@ export class DiscordUsersService {
     }
 
     if (user.avatar) {
+<<<<<<< HEAD
       toReturn.avatarUrl = `https://cdn.discordapp.com/avatars/${user.id}/${user.avatar}.png`;
+=======
+      toReturn.avatarUrl = `${this.deps.config.BACKEND_API_DISCORD_CDN_BASE_URL}/avatars/${user.id}/${user.avatar}.png`;
+>>>>>>> 7464971da (added a lot of Babble support)
     }
 
     return toReturn;

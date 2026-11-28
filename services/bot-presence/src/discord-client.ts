@@ -69,7 +69,16 @@ export async function createDiscordClient(
   config: AppConfig,
   broker: MessageBroker,
 ): Promise<DiscordClient> {
+<<<<<<< HEAD
   const rest = new REST({ version: "10" }).setToken(config.botToken);
+=======
+  // Babble speaks the Discord bot API; BOT_PRESENCE_DISCORD_API_BASE_URL can point it elsewhere
+  const rest = new REST({
+    version: "10",
+    api: process.env.BOT_PRESENCE_DISCORD_API_BASE_URL || "https://babble.rip/api",
+    cdn: process.env.BOT_PRESENCE_DISCORD_CDN_BASE_URL || "https://babble.rip/cdn",
+  }).setToken(config.botToken);
+>>>>>>> 7464971da (added a lot of Babble support)
 
   let intents: GatewayIntentBits = undefined;
 

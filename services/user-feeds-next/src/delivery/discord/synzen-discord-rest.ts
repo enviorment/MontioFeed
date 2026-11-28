@@ -28,7 +28,11 @@ export interface SynzenDiscordRestConfig {
 }
 
 const DISCORD_API_BASE_URL =
+<<<<<<< HEAD
   process.env.USER_FEEDS_DISCORD_API_BASE_URL || "https://discord.com/api/v10";
+=======
+  process.env.USER_FEEDS_DISCORD_API_BASE_URL || "https://babble.rip/api/v10";
+>>>>>>> 7464971da (added a lot of Babble support)
 
 // ============================================================================
 // Factory

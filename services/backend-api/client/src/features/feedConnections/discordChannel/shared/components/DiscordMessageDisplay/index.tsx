@@ -37,7 +37,11 @@ const DISCORD_V2_COMPONENT_TYPE = {
   Container: 17,
 } as const;
 
+<<<<<<< HEAD
 export const DISCORD_DEFAULT_AVATAR_URL = "https://cdn.discordapp.com/embed/avatars/0.png";
+=======
+export const DISCORD_DEFAULT_AVATAR_URL = "https://babble.rip/cdn/embed/avatars/0.png";
+>>>>>>> 7464971da (added a lot of Babble support)
 export const MONITORSS_USERNAME = "MonitoRSS";
 
 /**
@@ -164,7 +168,11 @@ const renderButtonElement = (
   if (btn.emoji?.id) {
     emojiElement = (
       <Image
+<<<<<<< HEAD
         src={`https://cdn.discordapp.com/emojis/${btn.emoji.id}.${
+=======
+        src={`https://babble.rip/cdn/emojis/${btn.emoji.id}.${
+>>>>>>> 7464971da (added a lot of Babble support)
           btn.emoji.animated ? "gif" : "png"
         }`}
         boxSize="20px"

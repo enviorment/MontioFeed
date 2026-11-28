@@ -127,7 +127,11 @@ export const DiscordChannelName: React.FC<Props> = ({
         _hover={{
           textDecoration: "underline",
         }}
+<<<<<<< HEAD
         href={`https://discord.com/channels/${serverId}/${channelId}`}
+=======
+        href={`https://babble.rip/channels/${serverId}/${channelId}`}
+>>>>>>> 7464971da (added a lot of Babble support)
         target="_blank"
         rel="noreferrer"
       >

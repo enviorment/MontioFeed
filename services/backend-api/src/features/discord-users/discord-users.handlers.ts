@@ -33,7 +33,11 @@ export async function getBotHandler(
   const bot = await discordUsersService.getBot();
 
   const botClientId = config.BACKEND_API_DISCORD_CLIENT_ID;
+<<<<<<< HEAD
   const inviteLink = `https://discord.com/oauth2/authorize?client_id=${botClientId}&scope=bot&permissions=19456`;
+=======
+  const inviteLink = `${config.BACKEND_API_DISCORD_WEB_BASE_URL}/oauth2/authorize?client_id=${botClientId}&scope=bot&permissions=19456`;
+>>>>>>> 7464971da (added a lot of Babble support)
 
   return reply.send({
     result: {

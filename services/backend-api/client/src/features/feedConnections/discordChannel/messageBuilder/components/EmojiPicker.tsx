@@ -128,7 +128,11 @@ export const EmojiPicker: React.FC<EmojiPickerProps> = ({ value, onChange, guild
               <HStack gap={1}>
                 {value.id ? (
                   <Image
+<<<<<<< HEAD
                     src={`https://cdn.discordapp.com/emojis/${value.id}.${
+=======
+                    src={`https://babble.rip/cdn/emojis/${value.id}.${
+>>>>>>> 7464971da (added a lot of Babble support)
                       value.animated ? "gif" : "png"
                     }`}
                     boxSize="18px"

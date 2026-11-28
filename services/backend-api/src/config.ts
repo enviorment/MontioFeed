@@ -20,10 +20,26 @@ const configSchema = z.object({
   BACKEND_API_DISCORD_CLIENT_SECRET: z.string().min(1),
   BACKEND_API_DISCORD_REDIRECT_URI: z.string().min(1),
   BACKEND_API_LOGIN_REDIRECT_URI: z.string().min(1),
+<<<<<<< HEAD
   BACKEND_API_DISCORD_API_BASE_URL: z
     .string()
     .url()
     .default("https://discord.com/api/v9"),
+=======
+  // Babble speaks the Discord bot API, so these point at Babble by default
+  BACKEND_API_DISCORD_API_BASE_URL: z
+    .string()
+    .url()
+    .default("https://babble.rip/api/v9"),
+  BACKEND_API_DISCORD_CDN_BASE_URL: z
+    .string()
+    .url()
+    .default("https://babble.rip/cdn"),
+  BACKEND_API_DISCORD_WEB_BASE_URL: z
+    .string()
+    .url()
+    .default("https://babble.rip"),
+>>>>>>> 7464971da (added a lot of Babble support)
 
   // MongoDB
   BACKEND_API_MONGODB_URI: z.string().min(1),
